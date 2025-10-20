@@ -1,0 +1,137 @@
+/* --- Base Style --- */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #11998e, #38ef7d);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 5px solid #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+}
+
+/* --- Resource Cards --- */
+.resource {
+    background-color: white;
+    border-radius: 15px;
+    width: 260px;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resource:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(56, 239, 125, 0.5);
+}
+
+.emoji {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.resource h3 {
+    color: #11998e;
+    font-size: 1.3em;
+}
+
+.resource p {
+    font-size: 0.95em;
+    color: #555;
+}
+
+.resource a {
+    display: inline-block;
+    background-color: #38ef7d;
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+.resource a:hover {
+    background-color: #11998e;
+}
+
+/* --- Coming Soon --- */
+.coming-soon {
+    opacity: 0.75;
+}
+.coming-soon a {
+    background-color: grey;
+    cursor: not-allowed;
+}
+
+/* --- Floating Button --- */
+#funFactBtn {
+    position: fixed;
+    bottom: 80px;
+    right: 30px;
+    background-color: #ff8c00;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+#funFactBtn:hover {
+    transform: scale(1.1);
+}
+
+#factBox {
+    display: none;
+    position: fixed;
+    bottom: 150px;
+    right: 30px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    max-width: 260px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* --- Footer --- */
+footer {
+    background: linear-gradient(90deg, #38ef7d, #11998e);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-size: 0.9em;
+}
